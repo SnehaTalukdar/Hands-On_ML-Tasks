@@ -18,5 +18,6 @@ Hands-On tasks:
 
 8. Clustering of Mall Customers Dataset (https://github.com/SnehaTalukdar/Mall-Customers_Clustering).
 
+9. Movie Recommendations System (https://github.com/SnehaTalukdar/Movie-Recommendations-System)
 
 

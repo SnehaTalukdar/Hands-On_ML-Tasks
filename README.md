@@ -1,7 +1,7 @@
 # Hands-On_ML-Tasks
-Throughout my 1st internship, i worked on various datasets as tasks. Here, I have mentioned all of them.
+## Throughout my 1st internship, i worked on various datasets as tasks. Here, I have mentioned all of them.
 
-Hands-On tasks:
+### <u>Hands-On tasks</u>:
 1. Titanic Dataset Cleaning (https://github.com/SnehaTalukdar/Titanic_Dataset-cleaning).
 
 2. EDA(Exploratory Data Analysis) AND Cleaning Project for the Titanic Dataset (https://github.com/SnehaTalukdar/Titanic_EDA-and-CLEANING).
